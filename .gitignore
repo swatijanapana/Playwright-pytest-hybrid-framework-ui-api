@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+.pytest_cache/
+
+# Reports
+Reports/Screenshots/
+
+# Mac files
+.DS_Store
