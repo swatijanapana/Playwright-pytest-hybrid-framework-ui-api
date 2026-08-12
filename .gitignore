@@ -3,10 +3,14 @@ venv/
 
 # Python cache
 __pycache__/
+*.pyc
 .pytest_cache/
 
-# Reports
-Reports/Screenshots/
+# Allure raw results (regenerated every test run)
+Reports/allure-results/
 
 # Mac files
 .DS_Store
+
+# PyCharm project settings
+.idea/
